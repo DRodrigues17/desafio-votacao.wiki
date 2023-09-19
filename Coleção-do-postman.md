@@ -1,4 +1,4 @@
-Coleção do postman para testar enpoints da API
+Coleção do postman para testar enpoints da API, para conseguir importar ela no postman, basta pegar o conteudo dela e salvar em um arquivo json
 
 ```json
 {
