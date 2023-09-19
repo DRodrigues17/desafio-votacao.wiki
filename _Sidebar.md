@@ -4,6 +4,8 @@
 
 * [Controllers](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-Controllers)
 
+* [Exceptions e Handler](https://github.com/DRodrigues17/desafio-votacao/wiki/Exceptions-e-Handler)
+
 * [DTOS e Mappers](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-DTOs-e-Mappers)
 
 * [Services](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-Services)
