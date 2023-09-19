@@ -1,4 +1,7 @@
-## docker-compose.yaml
+## Aqui explicarei as configurações do banco de dados de da API
+
+
+### docker-compose.yaml
 
 Nesse arquivo eu utilizo faço uma breve configuração para que utilizando a ferramenta docker, eu consiga criar o banco de dados da aplicação sem nenhum problema, podendo criar ele da mesma forma em qualquer máquina. Optei por essa abordagem por achar melhor, uma vez que como eu disse, poderia criar ele em qualquer máquina e seria uma ferramenta a menos pra instalar na minha máquina ou na maquina de qualquer pessoa que viesse a utilizar docker.
 
@@ -22,7 +25,7 @@ volumes:
   db-desafio:
 ```
 
-## application.yaml 
+### application.yaml 
 
 Nesse arquivo faço algumas configurações base do projeto, que serão aplicadas quando a aplicação real estiver executando.
 
@@ -49,7 +52,7 @@ A partir daqui eu basicamente fiz a conexão com o banco na parte do datasource,
     `show-sql: 'false'
 ```
 
-## configs
+### configs
 
 Na classe a abaixo, eu configuro o Swagger, que é uma biblioteca para documentar a aplicação.
 Encima da classe eu anoto ela com a anotação` @Configuration ` para sinalizar o spring que é uma classe de configuração e que ele precisa gerenciar e executar ela antes das outras.
