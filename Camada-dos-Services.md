@@ -1,4 +1,4 @@
-Aqui explicarei melhor as services, passando por seus métodos e decisões tomadas
+## Aqui explicarei melhor as services, passando por seus métodos e decisões tomadas
 
 Seguindo o padrão da documentação, vou abstrair do código aqui presente as anotações repetidas. Também vou remover as classes e deixar só os métodos para ficar algo mais limpo e focado nos métodos, pois nessa camada temos mais métodos com regras que precisam ser explicadas mais detalhadamente e acredito que por a classe na volta deles ia poluir um pouco a documentação.
 
