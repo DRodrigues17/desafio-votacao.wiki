@@ -1,0 +1,1 @@
+Aqui explicarei brevemente algumas abordagens escolhidas na camada de modelo
