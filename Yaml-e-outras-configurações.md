@@ -1,5 +1,3 @@
-### Aqui explicarei sobre as decisões tomadas nas configurações iniciais do projeto, envolvendo a pasta config, application.yaml e o docker-compose
-
 ## docker-compose.yaml
 
 Nesse arquivo eu utilizo faço uma breve configuração para que utilizando a ferramenta docker, eu consiga criar o banco de dados da aplicação sem nenhum problema, podendo criar ele da mesma forma em qualquer máquina. Optei por essa abordagem por achar melhor, uma vez que como eu disse, poderia criar ele em qualquer máquina e seria uma ferramenta a menos pra instalar na minha máquina ou na maquina de qualquer pessoa que viesse a utilizar docker.
