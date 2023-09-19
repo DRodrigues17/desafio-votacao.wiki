@@ -21,3 +21,7 @@ public interface VotoRepository extends JpaRepository<Voto, Integer> {
     boolean existsByAssociadoAndSessao(Associado associado, SessaoDeVoto sessao);
 }
 ```
+
+## Diagrama do banco 
+
+![Captura de tela 2023-09-19 101326](https://github.com/DRodrigues17/desafio-votacao/assets/91800053/c8d6ff10-4b24-4ea5-b815-81fcd50d4c45)
