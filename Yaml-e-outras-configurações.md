@@ -1,0 +1,1 @@
+Aqui explicarei sobre as decisões tomadas nas configurações iniciais do projeto, envolvendo a pasta config, application.yaml e o docker-compose
