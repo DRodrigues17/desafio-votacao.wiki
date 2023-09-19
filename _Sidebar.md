@@ -1,9 +1,9 @@
-# Home
+[Home](https://github.com/DRodrigues17/desafio-votacao/wiki/)
 
-# Controllers
+[Controllers](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
 
-# Services
+[Services](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
 
-# Repositories
+[Repositories](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
 
-# Yaml e outras configurações
+[Yaml e outras configurações](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
