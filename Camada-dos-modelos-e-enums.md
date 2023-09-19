@@ -1,4 +1,4 @@
-**## Aqui explicarei brevemente algumas abordagens escolhidas na camada de modelo**
+## Aqui explicarei brevemente algumas abordagens escolhidas na camada de modelo
 
 Antes de passar por cada uma eu vou explicar as anotações que estão em todas ou em algumas das classes, então vou deixar elas aqui no inicio e remover do código presente aqui na wiki, então não estranhe se o código estiver um pouco diferente sem algumas anotações.
 
