@@ -1,6 +1,7 @@
 Coleção do postman para testar enpoints da API
 
-`{
+```json
+{
 	"info": {
 		"_postman_id": "520a4891-139c-47e3-9f0c-21a82f399a84",
 		"name": "desafio-votação",
@@ -335,4 +336,5 @@ Coleção do postman para testar enpoints da API
 			"value": "http://localhost:8080/v1"
 		}
 	]
-}`
+}
+```
