@@ -4,7 +4,7 @@
 
 [Services](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-Services)
 
-[Models](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-modelos)
+[Modelos e Enums](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-modelos-e-enums)
 
 [Repositories](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-Repositories)
 
