@@ -1,9 +1,9 @@
 [Home](https://github.com/DRodrigues17/desafio-votacao/wiki/)
 
-[Controllers](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
+[Controllers](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-Controllers)
 
-[Services](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
+[Services](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-Services)
 
-[Repositories](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
+[Repositories](https://github.com/DRodrigues17/desafio-votacao/wiki/Camada-dos-Repositories)
 
-[Yaml e outras configurações](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
+[Configurações](https://github.com/DRodrigues17/desafio-votacao/wiki/Yaml-e-outras-configurações)
