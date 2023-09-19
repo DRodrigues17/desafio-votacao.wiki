@@ -1,0 +1,1 @@
+Aqui explicarei melhor as services, passando por seus métodos e decisões tomadas
