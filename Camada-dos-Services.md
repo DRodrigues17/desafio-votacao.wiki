@@ -135,7 +135,7 @@ Recebe um sessão request como parâmetro e salva a entidade dele no banco uma v
         return SessaoMapper.gerarResponseComResultados(sessao, pautaService.buscarPauta(sessao.getIdDaPauta()));
     }
 ```
-Busca uma sessão no banco pelo id requerido e retorna o response com número de votos e a lista de votos.
+Busca uma sessão no banco pelo id requerido e retorna o response com número de votos e a lista de votos. Caso a hora de fechamento já tenha passado, ela faz busca o resultado da seção com o método descobrirResultadoDaVotacao() e altera a situação da pauta no banco.
 
 ```java
     public SessaoDeVoto buscarSessaoNoBanco(Integer idSessao) {
